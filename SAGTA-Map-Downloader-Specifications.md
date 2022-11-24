@@ -1,21 +1,20 @@
-SAGTA map downloader specifications
+The SAGTA Map downloader web UI and LizMap/QGIS map layouts produced by printing must meet these specifications
 
-Lite
+# Lite
 
 auth: no
 map: Topo
 Functionality: All EXCEPT profile, MD,  
 
-Members
+# Members
 
 Auth: yes (SAGTA)
 Maps: all
 Functionality: all
 
+# Maps
 
-Maps
-
-Web
+## Web
 
 Base maps
 * OSM
@@ -26,9 +25,10 @@ Overlays
 * 1:10k grid
 
 
-Prints (pdfs from QGIS layouts)
+## Prints (pdfs from QGIS layouts)
 
-Template for all maps
+### Template for all maps
+
 * NGI graticule
 * Attribution
 * MD
@@ -37,7 +37,7 @@ Template for all maps
 * Title
 * Legend
 
-Topo
+### Topo
 
 Map layers:
 * 1:50k topo (from OSM or NGI servers)
@@ -48,8 +48,7 @@ Available scales:
 Template for topo
 * Index grid
 
-
-Ortho
+### Ortho
 
 Map layers:
 * NGI aerial (OSM servers)
@@ -60,7 +59,7 @@ Map layers:
 Available scales:
 * 1:5000 to 1:25000
 
-Hybrid
+### Hybrid
 
 Map layers:
 * 1:50k topo (with ‘multiply’ blending)
