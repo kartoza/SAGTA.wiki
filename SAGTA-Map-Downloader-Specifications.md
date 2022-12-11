@@ -46,7 +46,10 @@ Map layers:
 * 1:50k topo (from OSM or NGI servers)
 
 Available scales:
-* 1:10000 to 1:100000
+* 1:10000  (not while OSM NGI topo is in use, it does not render at this scale)
+* 1:25000
+* 1:50000
+* 1:100000
 
 Template for topo
 * standard template
@@ -64,7 +67,9 @@ Map layers:
 * Spot heights and trig beacons
 
 Available scales:
-* 1:5000 to 1:25000
+* 1:5000
+* 1:10000
+* 1:25000
 
 note ERRORS: no contours (even though 20m contours drew in web map). No trig beacons or spots heights. Graticule has a different style to Topo (use a template file!). 
 ![Screenshot 2022-12-11 at 13 47 25](https://user-images.githubusercontent.com/496911/206901794-60123a72-9285-42ce-b846-70e02a677ef2.png)
@@ -76,6 +81,8 @@ Map layers:
 * NGI aerial
 
 Available scales:
-* 1:10000 to 1:25000
+* 1:10000 (not while OSM NGI topo is in use, it does not render at this scale)
+* 1:25000
+* 1:50000
 
 ![Screenshot 2022-12-11 at 13 56 09](https://user-images.githubusercontent.com/496911/206902153-42874e59-c9da-45b9-a87d-f4d1c5bc2405.png)
