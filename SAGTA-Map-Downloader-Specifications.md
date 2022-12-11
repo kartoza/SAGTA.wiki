@@ -10,12 +10,11 @@ Print map EXCLUDES: magnetic declination
 
 Web functionality: All EXCEPT profile  
 
-This shows the correct initial Lite web view. Note available layers and functions: 
-![Screenshot 2022-12-11 at 12 11 55](https://user-images.githubusercontent.com/496911/206898217-3366fe7d-1e52-446c-bb01-b8c31366ec0b.png)
+This shows the correct initial Lite web view (with overlays and base layers expanded). Note available layers and functions: 
+![Screenshot 2022-12-11 at 12 37 22](https://user-images.githubusercontent.com/496911/206898879-41f235c2-411b-4812-a57b-b744aa8b6aac.png)
 
-This shows the correct template for Lite Topo map, :
+This shows the correct template and content for Lite Topo map, [except for graticule labels missing on the RH side](https://github.com/kartoza/SAGTA/issues/8#issuecomment-824607734) :
 ![Screenshot 2022-12-11 at 12 28 18](https://user-images.githubusercontent.com/496911/206898510-a9a3988e-9d6e-4b09-a1f6-a6ec87456fd1.png)
-
 
 # Pro
 
@@ -24,19 +23,6 @@ Auth: yes (SAGTA members only)
 Print maps: all
 
 Web functionality: all
-
-***
-
-## Web map
-
-Base maps
-* OSM
-* NGI ortho
-* NGI topo
-
-Overlays
-* 1:50k grid
-* 1:10k grid
 
 ## Print Maps (pdfs from QGIS Layouts)
 
